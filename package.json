@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@julusian/midi": "^3",
-    "ws": "^8.20.0"
+    "ws": "^8.23.0"
   },
   "build": {
     "appId": "com.tomsfaire.midi-qsys-bridge",
