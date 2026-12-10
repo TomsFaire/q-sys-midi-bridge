@@ -39,5 +39,12 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      # Electron >= 45.6 no longer downloads its binary on `npm ci`; it does so
+      # lazily on first require. Parallel test files then race and collide
+      # ("File exists"). Install it once up front. The script is idempotent
+      # and exists in older Electron versions too.
+      - name: Install Electron binary
+        run: node node_modules/electron/install.js
+
       - name: Build and test
         run: npm test
