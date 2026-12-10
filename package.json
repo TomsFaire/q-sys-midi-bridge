@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@electron/rebuild": "^4.2.1",
-    "@types/node": "^20",
+    "@types/node": "^26",
     "@types/ws": "^8.18.2",
     "electron": "^45.6.1",
     "electron-builder": "^26.18.0",
