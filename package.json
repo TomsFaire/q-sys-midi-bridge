@@ -18,7 +18,7 @@
     "@types/ws": "^8.18.2",
     "electron": "^45.6.1",
     "electron-builder": "^26.18.0",
-    "typescript": "^5"
+    "typescript": "^7"
   },
   "dependencies": {
     "@julusian/midi": "^3",
