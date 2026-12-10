@@ -1,0 +1,34 @@
+version: 2
+updates:
+  # npm dependencies (package.json / package-lock.json)
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: "deps"
+      prefix-development: "deps-dev"
+    groups:
+      # Minor/patch bumps arrive as one PR per week instead of many.
+      npm-minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+    # Major bumps still open individually so each can be tested on its own.
+    # Electron majors need `npm run rebuild-midi` (native @julusian/midi) and
+    # a real-hardware check before merging.
+
+  # GitHub Actions used by .github/workflows/*
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    commit-message:
+      prefix: "ci"
+    groups:
+      github-actions:
+        patterns:
+          - "*"
