@@ -15,14 +15,14 @@
   "devDependencies": {
     "@electron/rebuild": "^4.2.1",
     "@types/node": "^20",
-    "@types/ws": "^8.18.1",
-    "electron": "^45.0.0",
-    "electron-builder": "^26.15.3",
+    "@types/ws": "^8.18.2",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0",
     "typescript": "^5"
   },
   "dependencies": {
     "@julusian/midi": "^3",
-    "ws": "^8.23.0"
+    "ws": "^8.23.1"
   },
   "build": {
     "appId": "com.tomsfaire.midi-qsys-bridge",
