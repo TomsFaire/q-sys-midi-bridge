@@ -19,9 +19,9 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # macos-14 matches the release runner (Apple Silicon DMG).
+        # macos-latest matches the release runner (Apple Silicon DMG).
         # ubuntu keeps the planned headless Linux build honest.
-        os: [macos-14, ubuntu-latest]
+        os: [macos-latest, ubuntu-latest]
     runs-on: ${{ matrix.os }}
     timeout-minutes: 15
 
